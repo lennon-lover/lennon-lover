@@ -1,7 +1,7 @@
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=lennon-lover&color=yellow&label=little%20lennon's" alt="Profile Views">
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F8E065E1&width=500&lines=he's+a+real+no+where+man;sitting+in+his+nowhere+land;making+all+his+nowhere+plans+for+nobody.+.+.;doesn't+have+a+point+of+view;knows+not+where+he's+going+to;Isn't+he+a+bit+like+you+and+me%3F;no+where+man%2C+please+listen;you+don't+know+what+you're+missing;no+where+man.+The+world+is+at+your+command!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&duration=1500&color=F8E065E1&width=500&lines=he's+a+real+no+where+man;sitting+in+his+nowhere+land;making+all+his+nowhere+plans+for+nobody.+.+.;doesn't+have+a+point+of+view;knows+not+where+he's+going+to;Isn't+he+a+bit+like+you+and+me%3F;no+where+man%2C+please+listen;you+don't+know+what+you're+missing;no+where+man.+The+world+is+at+your+command!" alt="Typing SVG" />
 <p align="center">
 <img width="476" height="540" alt="image" src="https://github.com/user-attachments/assets/7402053b-c065-4496-b94f-314eb5da78ce" />
 <p align="center">𝗜 l𝗼v𝗲 𝗝o𝗵n 𝘭e𝘯n𝘰n!!
