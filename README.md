@@ -1,5 +1,5 @@
 <p align="center">
-![Profile Views](https://komarev.com/ghpvc/?username=lennon-lover)
+<img src=" + https://komarev.com + /ghpvc/?username=lennon-lover" alt="Profile Views" />
 <p align="center">
 <img width="476" height="600" alt="image" src="https://github.com/user-attachments/assets/7402053b-c065-4496-b94f-314eb5da78ce" />
 <p align="center">I love John Lennon!!
