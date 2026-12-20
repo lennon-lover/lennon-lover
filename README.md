@@ -3,7 +3,7 @@
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&duration=1800&color=F8E065E1&width=500&lines=he's+a+real+no+where+man;sitting+in+his+nowhere+land;making+all+his+nowhere+plans+for+nobody...;doesn't+have+a+point+of+view;knows+not+where+he's+going+to;Isn't+he+a+bit+like+you+and+me%3F;no+where+man%2C+please+listen;you+don't+know+what+you're+missing;no+where+man.+The+world;is+at+your+command!;he's+as+blind+as+he+can+be;just+sees+what+he+want's+to+see;no+where+man+can+you+see+me+at+all?;no+where+man,+don't+worry;take+your+time,+don't+hurry;leave+it+all...+till+somebody+else;lends+you+a+hand!!!" alt="Typing SVG" />
 <p align="center">
-<img width="476" height="520" alt="image" src="https://github.com/user-attachments/assets/7402053b-c065-4496-b94f-314eb5da78ce" />
+<img width="676" height="820" alt="image" src="https://github.com/user-attachments/assets/7402053b-c065-4496-b94f-314eb5da78ce" />
 <p align="center">𝗜 l𝗼v𝗲 𝗝o𝗵n 𝘭e𝘯n𝘰n!!
 <p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
 
