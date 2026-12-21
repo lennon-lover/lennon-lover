@@ -14,4 +14,4 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=200&duration=3000&color=000000&width=500&lines=you+may+say+I'm+a+dreamer...;but+I'm+not+the+only+one" alt="Typing SVG" />
 <p align="center">═══════
 <p align="center">
-<img width="320" height="236" alt="john-lennon-looking" src="https://github.com/user-attachments/assets/f3e7ab4a-ddd4-4278-9976-5da3a8fe39ed" />
+<img width="420" height="236" alt="john-lennon-looking" src="https://github.com/user-attachments/assets/f3e7ab4a-ddd4-4278-9976-5da3a8fe39ed" />
