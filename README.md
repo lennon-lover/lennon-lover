@@ -1,3 +1,4 @@
+<p align="center"><img width="459" height="269" alt=" " src="https://github.com/user-attachments/assets/20afcbdd-cd4d-42a9-aa44-ba6f1a857307" />
 <p align="center">
 <p align="center">═══════
 <p align="center">
@@ -8,6 +9,5 @@
 <img width="476" height="620" alt="image" src="https://github.com/user-attachments/assets/7402053b-c065-4496-b94f-314eb5da78ce" />
 <p align="center">𝗜 l𝗼v𝗲 𝗝o𝗵n 𝘭e𝘯n𝘰n!!
 <p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
-<p align="center"><img width="359" height="269" alt=" " src="https://github.com/user-attachments/assets/20afcbdd-cd4d-42a9-aa44-ba6f1a857307" />
-<p align="center"><img width="360" height="270" alt="John, Paul, and George (along with Jimmie Nicol) tour the canals in Amsterdam, Netherlands_ (June 6th, 1964)" src="https://github.com/user-attachments/assets/a2e6f67f-349c-43e1-aa4b-b6db5f6ced7e" />
+<p align="center"><img width="560" height="270" alt="John, Paul, and George (along with Jimmie Nicol) tour the canals in Amsterdam, Netherlands_ (June 6th, 1964)" src="https://github.com/user-attachments/assets/a2e6f67f-349c-43e1-aa4b-b6db5f6ced7e" />
 
