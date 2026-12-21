@@ -11,4 +11,4 @@
 <p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
 <p align="center"><img width="460" height="270" alt="John, Paul, and George (along with Jimmie Nicol) tour the canals in Amsterdam, Netherlands_ (June 6th, 1964)" src="https://github.com/user-attachments/assets/a2e6f67f-349c-43e1-aa4b-b6db5f6ced7e" />
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=200&duration=2000&color=000000&width=500&lines=you+may+say+I'm+a+dreamer...;but+I'm+not+the+only+one" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=200&duration=3000&color=000000&width=500&lines=you+may+say+I'm+a+dreamer...;but+I'm+not+the+only+one" alt="Typing SVG" />
