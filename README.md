@@ -3,18 +3,18 @@
 <p align="center">
 <p align="center"><img src="https://komarev.com/ghpvc/?username=lennon-lover&color=red&label=little%20lennon's" alt="Profile Views">
 <p align="center">
-<p align="center"><p align="center"><img width="370" height="278" alt="strawberry fields forever" src="https://github.com/user-attachments/assets/3338a0c9-6ef4-4282-9628-ed5cc1bf6507" />
+<img width="610" height="503" alt="low honor" src="https://github.com/user-attachments/assets/9c7bbb7a-1924-43cf-8709-10a3e3d2e821" />
 <p align="center">
 <p align="center">═══════
- <p align="center">
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&duration=2000&color=A81D13&width=500&lines=let+me+take+you+down;cause+i'm+going+to;strawberry+fields.+nothing+is+real.;and+nothing+to+get+hung+about!!;strawberry+fields+forever!!!!!" alt="Typing SVG" />
-<p align="center">⸺ 　 ׄ 𝗶 l𝘰v𝗲 j𝘰h𝗻 l𝘦n𝗻o𝘯!! ׅ 　 ︵ . 　 ⸻
+<p align="center">
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&duration=2000&color=A81D13&width=500&lines=We+can't+always+fight+nature,+John;+We+can't+fight+change;+We+can't+fight+gravity;+We+can't+fight+nothing;+My+whole+life,+all+I+ever+did+was+fight;+But+I+can't+give+up,+neither;+I+can't+fight+my+own+nature;+That's+a+paradox,+John;+You+see?+When+I'm+gone,+they'll+just+find+another+monster;+They+have+to,+because+they+have+to+justify+their+wages;+Our+time+is+passed,+John" alt="Typing SVG" />
+<p align="center"><img width="359" height="450" alt="our time has passed john" src="https://github.com/user-attachments/assets/e1deb4d3-d933-4eb1-8e1b-ef79c4cc9d99" />
  <p align="center">
 <p align="center"><img width="674" height="455" alt="image" src="https://github.com/user-attachments/assets/bf8bfc5d-a8bf-4f40-a469-1d716bc4dac1" />
  <p align="center">
 <p align="center"> 　 ︵ . 　 ⸻ 𝗺y 𝘀t𝘳𝗮w𝘱𝗮g𝘦 𝘀a𝘺𝘀 ( 𝗺o𝘴𝘁l𝘺 ) 𝗲v𝘦𝗿y𝘵𝗵i𝘯𝗴 𝗮b𝘰𝘂t 𝗺e!! ︵︵
  <p align="center">
-<p align="center">. . .
+<p align="center"><img width="738" height="414" alt="van der linde" src="https://github.com/user-attachments/assets/f182b93a-3687-490a-a7f1-33d716f4c545" />
 <p align="center">
 <p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
 <p align="center">
