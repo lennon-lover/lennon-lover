@@ -7,7 +7,10 @@
 <p align="center">═══════
 <p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
 <p align="center">
+<p align="center">
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&duration=2800&color=2EA043&width=500&lines=you+may+say+i'm+a+dreamer...;but+i'm+not+the+only+one" alt="Typing SVG" />
+<p align="center">
+<p align="center">
 <p align="center">⸺ 　 ׄ 𝗶 l𝘰v𝗲 j𝘰h𝗻 l𝘦n𝗻o𝘯!! 🪲 ׅ 　 ︵ . 　 ⸻ 
 <p align="center">
 <p align="center">═══════
