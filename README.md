@@ -13,7 +13,8 @@
 <p align="center"><img width="674" height="455" alt="image" src="https://github.com/user-attachments/assets/bf8bfc5d-a8bf-4f40-a469-1d716bc4dac1" />
  <p align="center">
 <p align="center"> 　 ︵ . 　 ⸻ 𝗺y 𝘀t𝘳𝗮w𝘱𝗮g𝘦 𝘀a𝘺𝘀 ( 𝗺o𝘴𝘁l𝘺 ) 𝗲v𝘦𝗿y𝘵𝗵i𝘯𝗴 𝗮b𝘰𝘂t 𝗺e!! ︵︵
-<p align="center">═══════
+ <p align="center">
+<p align="center">. . .
 <p align="center">
 <p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
 <p align="center">
