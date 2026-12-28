@@ -11,5 +11,3 @@
 <p align="center">
 <p align="center">═══════
 <p align="center">
-<p align="center">
-<p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
