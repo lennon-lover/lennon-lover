@@ -1,7 +1,7 @@
 <p align="center">
 <p align="center">═══════
 <p align="center">
-<p align="center"><img src="https://komarev.com/ghpvc/?username=lennon-lover&color=green&label=little%20lennon's" alt="Profile Views">
+<p align="center"><img src="https://komarev.com/ghpvc/?username=lennon-lover&color=red&label=little%20lennon's" alt="Profile Views">
 <p align="center"><img width="736" height="414" alt="sergt_ pepper beatles desktop wallpaper" src="https://github.com/user-attachments/assets/af3f2b2c-acaa-46b2-bd86-b3851923b073" />
 <p align="center">
 <p align="center">═══════
