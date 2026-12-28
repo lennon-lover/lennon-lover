@@ -3,7 +3,7 @@
 <p align="center">
 <p align="center"><img src="https://komarev.com/ghpvc/?username=lennon-lover&color=red&label=little%20lennon's" alt="Profile Views">
 <p align="center">
-<img width="610" height="503" alt="low honor" src="https://github.com/user-attachments/assets/9c7bbb7a-1924-43cf-8709-10a3e3d2e821" />
+<img width="310" height="203" alt="low honor" src="https://github.com/user-attachments/assets/9c7bbb7a-1924-43cf-8709-10a3e3d2e821" />
 <p align="center">
 <p align="center">═══════
 <p align="center">
