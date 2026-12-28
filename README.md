@@ -7,6 +7,6 @@
 <p align="center">═══════
 <p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
 <p align="center">
-<img src="https://demolab.com" alt="Typing SVG" />-svg.demolab.com?font=Fira+Code&pause=1000&duration=1800&color=28A745&width=500&lines=you+may+say+i'm+a+dreamer...;but+i'm+not+the+only+one
+<img src="https://demolab.com" alt="![Typing SVG](https://demolab.com)font=Fira+Code&pause=1000&duration=1800&color=28A745&width=500&lines=you+may+say+i'm+a+dreamer...;but+i'm+not+the+only+one
 <p align="center">
 <img width="735" height="414" alt="The beatles" src="https://github.com/user-attachments/assets/0ff746d5-ef59-4da6-ae09-5365d6a96580" />
