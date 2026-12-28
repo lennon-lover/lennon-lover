@@ -2,7 +2,6 @@
 <p align="center">═══════
 <p align="center">
 <p align="center"><img src="https://komarev.com/ghpvc/?username=lennon-lover&color=red&label=little%20lennon's" alt="Profile Views">
-<p align="center"><img width="734" height="702" alt="John Lennon during the filming of Strawberry Fields Forever in Knole Park, Kent U_K  January 30, 1967" src="https://github.com/user-attachments/assets/d57ba63e-4306-46d3-a1a3-93f6dc1693cd" />
 <p align="center">
 <p align="center">═══════
 <p align="center">
