@@ -11,10 +11,5 @@
 <p align="center">
 <p align="center">═══════
 <p align="center">
-<img width="735" height="414" alt="The beatles" src="https://github.com/user-attachments/assets/0ff746d5-ef59-4da6-ae09-5365d6a96580" />
 <p align="center">
 <p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵ . 　 ⸻ 　( 𝗜 L𝘖V𝗘 C + 𝘏 !! )
-<p align="center">
-<p align="center"><img width="736" height="551" alt="john lennon" src="https://github.com/user-attachments/assets/21cdef19-90ce-46a6-9576-9ba143a2d9df" />
-<p align="center">
-
