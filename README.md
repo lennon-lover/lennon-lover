@@ -17,4 +17,4 @@
 <p align="center">
 <p align="center"><img width="736" height="551" alt="john lennon" src="https://github.com/user-attachments/assets/21cdef19-90ce-46a6-9576-9ba143a2d9df" />
 <p align="center">
-<p align="center">⸺ 　 ׄ 𝗶 l𝘰v𝗲 j𝘰h𝗻 l𝘦n𝗻o𝘯!! 🪲 ׅ 　 ︵ . 　 ⸻ 
+
