@@ -4,11 +4,13 @@
 <p align="center">═══════
  <p align="center">" you are stardust . "
  <p align="center">
-<p align="center"><img width="736" height="414" alt=" -9" src="https://github.com/user-attachments/assets/a02036dc-f9dd-493c-86b6-1a60d82d4ba0" />
+<p align="center"><img width="736" height="552" alt="Gato" src="https://github.com/user-attachments/assets/e7f26a55-ede0-4d82-82c8-cacdc0525c1a" />
 <p align="center">
-<p align="center">⸺ 　 ׄ 𝗳e𝘦l 𝗳r𝘦e 𝘁o 𝘊 + H ׅ 　 ︵
 <p align="center">
-
+<p align="center"><img width="735" height="545" alt=" -12" src="https://github.com/user-attachments/assets/cc515e7f-07ca-4506-a022-e8185a745655" />
+<p align="center">
+<p align="center">
+<p align="center"><img width="736" height="534" alt="Star" src="https://github.com/user-attachments/assets/21b52d88-a348-4768-9b99-25967bfd03ec" />
 
 
 
