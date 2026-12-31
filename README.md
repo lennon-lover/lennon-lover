@@ -1,6 +1,4 @@
 <p align="center">
-<p align="center">═══════
-<p align="center">
 <p align="center"><img src="https://komarev.com/ghpvc/?username=lennon-lover&color=blue&label=little%20lennon's" alt="Profile Views">
 <p align="center">
 <p align="center">═══════
