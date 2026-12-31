@@ -14,6 +14,7 @@
 <p align="center">
  <p align="center"><img width="736" height="414" alt=" -9" src="https://github.com/user-attachments/assets/a02036dc-f9dd-493c-86b6-1a60d82d4ba0" />
 <p align="center">
+<p align="center">═══════
 <p align="center">
  <p align="center"><img width="375" height="374" alt="The Beatles _ Photo history_" src="https://github.com/user-attachments/assets/f83e06da-1b5b-44c1-ae12-3624af2ac807" />
 
