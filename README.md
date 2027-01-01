@@ -8,7 +8,7 @@
 <p align="center">
 <p align="center">ᯓ★
 <p align="center">
-<p align="center">ıl 𓈒　　　 . 𝘄h𝘦𝙣 𝗜 h𝘢𝙫𝗲 t𝘩𝙚 𝗯u𝘴𝙮 𝘀y𝘮𝙗𝗼l 𝘰𝙣 , 𝘄h𝘪𝙨𝗽e𝘳 𝙛𝗼r 𝘢 𝙧𝗲s𝘱𝙤𝗻s𝘦, 𝙄 ' 𝗺 u𝘴𝙪𝗮l𝘭𝙮 𝗼f𝘧 𝙩𝗮b  .     ⸝⸝　　　　 ⌓⌓　 ( 𝘮𝙮 𝗿e𝘴𝙥𝗼n𝘴𝙚 𝗺i𝘨𝙝𝘁 b𝘦 𝙨𝗹o𝘸 ) 𝙬𝗵e𝘯 𝙄 𝗵a𝘷𝙚 𝘁h𝘦 𝙖𝘄a𝘺 𝙨𝘆m𝘣𝙤𝗹 , I ' 𝘮 𝙖𝗳k . 𝗶f 𝘪 h𝘢𝙫𝗲 t𝘩𝙚 𝗼n𝘭i𝘯e 𝘀y𝘮𝙗𝗼l , 𝗜 ' 𝗺 o𝘯l𝘪n𝘦 o𝘳 𝙢𝗮k𝘪n𝘨 𝗽o𝘯i𝘦s ✦ ! !
+<p align="center">ıl 𓈒　　　 . 𝘄h𝘦𝙣 𝗜 h𝘢𝙫𝗲 t𝘩𝙚 𝗯u𝘴𝙮 𝘀y𝘮𝙗𝗼l 𝘰𝙣 , 𝘄h𝘪𝙨𝗽e𝘳 𝙛𝗼r 𝘢 𝙧𝗲s𝘱𝙤𝗻s𝘦, 𝙄 ' 𝗺 u𝘴𝙪𝗮l𝘭𝙮 𝗼f𝘧 𝙩𝗮b  .     ⸝⸝　　　　 ⌓⌓　 ( 𝘮𝙮 𝗿e𝘴𝙥𝗼n𝘴𝙚 𝗺i𝘨𝙝𝘁 b𝘦 𝙨𝗹o𝘸 ) 𝙬𝗵e𝘯 𝙄 𝗵a𝘷𝙚 𝘁h𝘦 𝙖𝘄a𝘺 𝙨𝘆m𝘣𝙤𝗹 , I ' 𝘮 𝙖𝗳k . 𝗶f 𝙄 h𝘢𝙫𝗲 t𝘩𝙚 𝗼n𝘭i𝘯e 𝘀y𝘮𝙗𝗼l , 𝗜 ' 𝗺 o𝘯l𝘪n𝘦 o𝘳 𝙢𝗮k𝘪n𝘨 𝗽o𝘯i𝘦s ✦ ! !
 <p align="center">
 <p align="center"><img width="535" height="345" alt=" -12" src="https://github.com/user-attachments/assets/cc515e7f-07ca-4506-a022-e8185a745655" />
 
