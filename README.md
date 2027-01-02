@@ -4,7 +4,7 @@
 <p align="center">═══════
  <p align="center">" you are stardust . "
  <p align="center">
-<p align="center"><img width="636" height="452" alt="Gato" src="https://github.com/user-attachments/assets/e7f26a55-ede0-4d82-82c8-cacdc0525c1a" />
+<p align="center"><img width="636" height="441" alt="cat,cute,galaxy" src="https://github.com/user-attachments/assets/d188e8d1-228c-43f5-a511-fbf81a06deaf" />
 <p align="center">
 <p align="center">ᯓ★
 <p align="center">
